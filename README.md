@@ -77,5 +77,10 @@ doppler-speed-estimator-matlab/
 - The speed of sound is assumed constant during a test.
 - The tone frequency must be measured while the source is stationary at the start of each recording.
 
+# Report
+
+The full report, with the derivation, filter design, code and results, is in [Doppler_Speed_Estimator_Project_Report.pdf](https://github.com/user-attachments/files/36313353/Doppler_Speed_Estimator_Project_Report.pdf)
+
+
 
 
