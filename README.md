@@ -46,7 +46,6 @@ Zero-padding reduces the FFT bin spacing from 4 Hz to 0.244 Hz, which gives a sp
 
 All three processing options gave the same estimates in both segments.
 
-![Estimated speed compared with true speed](docs/images/speed_estimate.png)
 
 ## Requirements
 
