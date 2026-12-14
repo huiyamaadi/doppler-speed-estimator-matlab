@@ -64,8 +64,7 @@ doppler-speed-estimator-matlab/
 ├── doppler_speed_estimator.m    main script (includes the track_frequency function)
 ├── docs/
 │   ├── Doppler_Speed_Estimator_Report.pdf
-│   └── images/
-│       └── speed_estimate.png
+│  
 └── README.md
 ```
 
